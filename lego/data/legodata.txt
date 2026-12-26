@@ -50,6 +50,7 @@
 30718,Creator,Cataclaws Snow Adventure
 30719,City,Go-Kart Racer
 30723,Ninjago,Cole's Car
+30731,Animal Crossing,Tom Nook and Flying Present
 30735,Technic,Hot Rod Car
 31056,Creator,Green Truck
 31058,Creator,Mighty Dinosaurs
@@ -114,6 +115,7 @@
 71792,Ninjago,Sora's Transforming Mech Bike Racer
 71821,Ninjago,Cole's Titan Dragon Mech
 71862,Ninjago,Lloyd's Dragon Mech Battle Pack
+71839,Ninjago,Arin's Spinjitzu Battle Mech 
 72041,Super Mario,Party at Toad's House
 75004,Star Wars,Z-95 Headhunter
 75030,Star Wars,Han Solo Millennium Falcon Microfighter
@@ -158,6 +160,7 @@
 76284,Super Heroes,Green Goblin
 76335,Super Heroes,Spider-Man vs. Ghost Rider Motorcycle
 76336,Super Heroes,Spider-Man Car vs. Venomized Wolverine
+76338,Super Heroes,Mech Battle: Spider-Man vs. Doc Ock
 76906,Speed Champions,1970 Ferrari 512 M
 76908,Speed Champions,Lamborghini Countach
 76916,Speed Champions,Porsche 963
@@ -168,4 +171,6 @@
 76962,Jurassic World,Baby Bumpy: Ankylosaurus
 77238,Speed Champions,Lamborghini Revuelto & Huracán STO
 77242,Speed Champions,Ferrari SF-24 F1 Race Car
+77254,Speed Champions,Ferrari SF90 XX Stradale
 77261,Speed Champions,Ferrari 499P
+80117,Spring Festival,Good Fortune
