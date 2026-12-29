@@ -93,6 +93,7 @@
 60391,City,Construction Trucks and Wrecking Ball Crane
 60402,City,Monster Truck
 60431,City,Space Explorer Rover and Alien Life
+60447,City,Off-Road Mountain Truck
 70418,Hidden Side,J.B.'s Ghost Lab
 70419,Hidden Side,Wrecked Shrimp Boat
 70612,Ninjago Movie,Green Ninja Mech Dragon
